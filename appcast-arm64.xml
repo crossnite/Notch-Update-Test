@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Notch Studio</title>
+    <item>
+      <title>Notch Studio 0.3.0-beta.1</title>
+      <link>https://github.com/crossnite/Notch-Update-Test/releases/tag/v0.3.0-beta.1</link>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.3.0-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/crossnite/Notch-Update-Test/releases/download/v0.3.0-beta.1/NotchStudio-0.3.0-beta.1-arm64-LOCAL.dmg" sparkle:edSignature="b1NDgoEvL3HAHOv7JFVS8I3TPCLjh2DAW81PyHaxBbuRWZeZ3FYiIdEL9/wdK1/ELQKl1JZG18jPhyzrpddGBA==" length="8279418" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: OcACItCVkfxslxHJz97ECeCarWc1b6A1750AsOXzsd2snspBI9aoFh4MLVEQlb3za9icjk3H03rGKIEEoD80DQ==
+length: 1112
+-->
