@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Notch Studio</title>
     <item>
-      <title>Notch Studio 0.3.0-beta.2</title>
-      <link>https://github.com/crossnite/Notch-Update-Test/releases/tag/v0.3.0-beta.2</link>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>0.3.0-beta.2</sparkle:shortVersionString>
+      <title>Notch Studio 0.3.1-beta.1</title>
+      <link>https://github.com/crossnite/Notch-Update-Test/releases/tag/v0.3.1-beta.1</link>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.3.1-beta.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/crossnite/Notch-Update-Test/releases/download/v0.3.0-beta.2/NotchStudio-0.3.0-beta.2-arm64-LOCAL.dmg" sparkle:edSignature="fX9d/SeS6zI37k5+r1BXHkKfzJ10r1qViuHWjn7+d/nXHTgAHmJwFx0eJIVyxxlnReznauNo8eAEOYIJ85qiBw==" length="8279444" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/crossnite/Notch-Update-Test/releases/download/v0.3.1-beta.1/NotchStudio-0.3.1-beta.1-arm64-LOCAL.dmg" sparkle:edSignature="mZxDl401OEkLPsxidKc+Gr2VWJQ18TRNrTpFyxaJ43Xi1c5X2mjI12m27DdHTKHYEfRKJ44iICsWQhKdyOLyDg==" length="8280085" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +QZ6Sp7MtTijrJXAuYYcFgGvcxUTaRe/RRDd6rfP9HgCgfrHynkP2D3CpG8YhqwaGh5MGrbOSKEf902rXosYDg==
+edSignature: KHOCr5YhajubMK9ny/NWjmbMWFMXrmiS7G7pxsfe2z9wik/cffHZcmc8ASaOC3oIuN7PyvK1qhn8YYL48dM6Cw==
 length: 1112
 -->
